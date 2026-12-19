@@ -1,0 +1,13 @@
+version: 2
+updates:
+  # Supply chain: Gradle/AndroidX dependencies declared in
+  # gradle/libs.versions.toml and the GitHub Actions workflow.
+  # Dependabot opens PRs for updates; Android CI verifies them.
+  - package-ecosystem: "gradle"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
